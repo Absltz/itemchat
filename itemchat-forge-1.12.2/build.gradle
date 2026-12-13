@@ -1,0 +1,40 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'com.example.itemchat'
+version = mod_version
+base.archivesName = 'itemchat'
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+minecraft {
+    mappings channel: 'stable', version: '39-1.12'
+}
+
+repositories {
+    maven { url = 'https://maven.blamejared.com/'; content { includeGroup 'mezz.jei' } }
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+    compileOnly 'mezz.jei:jei_1.12.2:4.16.1.1013:api'
+    compileOnly 'curse.maven:ftblib-237167:2985811'
+    compileOnly 'curse.maven:ftbquests-289412:3156637'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching(['mcmod.info', 'version.properties']) { expand version: project.version }
+}
+
+jar {
+    archiveClassifier = 'forge-1.12.2'
+    finalizedBy 'reobfJar'
+}

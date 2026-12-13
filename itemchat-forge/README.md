@@ -26,7 +26,7 @@
 
 ## 安装
 
-将 `itemchat-1.3.1-forge.jar` 放入客户端和服务端的 `mods` 目录。单人游戏只需放入客户端。更新时替换旧 jar，保留一个 ItemChat 版本即可。
+将下载的 Forge 1.20.1 版 jar 放入客户端和服务端的 `mods` 目录。单人游戏只需放入客户端。更新时替换旧 jar，保留一个 ItemChat 版本即可。
 
 JEI 和 FTB Quests 为可选依赖。需要任务功能时，请在客户端和服务端安装 FTB Quests 及其依赖。
 
@@ -50,7 +50,7 @@ JEI 和 FTB Quests 为可选依赖。需要任务功能时，请在客户端和�
 ./gradlew build
 ```
 
-产物：`build/libs/itemchat-1.3.1-forge.jar`。
+构建产物位于 `build/libs/itemchat-1.3.1-forge-1.20.1.jar`。
 
 ## 许可证
 

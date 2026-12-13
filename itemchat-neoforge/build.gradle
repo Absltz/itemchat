@@ -119,10 +119,9 @@ tasks.named('processResources', ProcessResources).configure {
     }
 }
 
-// 产物命名规则：<modid>-<modversion>-<loader>.jar
-// 例如 itemchat-1.1.0-neoforge.jar，与 Forge 版的 itemchat-1.0.0.jar 区分开。
+// <modid>-<modversion>-<loader>-<minecraft_version>.jar
 tasks.named('jar', Jar).configure {
-    archiveClassifier = 'neoforge'
+    archiveClassifier = "neoforge-${minecraft_version}"
 }
 
 // ---------------------------------------------------------------------------

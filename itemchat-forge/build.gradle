@@ -145,13 +145,12 @@ tasks.named('processResources', ProcessResources).configure {
 }
 
 // ---------------------------------------------------------------------------
-// 产物命名规则：<modid>-<modversion>-<loader>.jar
-// 即 itemchat-1.2.0-forge.jar，与 NeoForge 版的 itemchat-1.1.0-neoforge.jar 区分开。
+// <modid>-<modversion>-<loader>-<minecraft_version>.jar
 // ForgeGradle 会在 jar 之后把它 reobf（SRG 化），RenameJarInPlace 是原地替换，
 // 所以 build/libs 里留下的就是可直接放进 mods/ 的成品。
 // ---------------------------------------------------------------------------
 tasks.named('jar', Jar).configure {
-    archiveFileName = "${mod_id}-${mod_version}-forge.jar"
+    archiveClassifier = "forge-${minecraft_version}"
 
     manifest {
         attributes([
