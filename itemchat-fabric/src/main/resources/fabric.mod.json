@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "itemchat",
+  "version": "${version}",
+  "name": "ItemChat",
+  "description": "Share hovered items and quests in chat. Rebind the middle mouse shortcut in Controls.",
+  "authors": ["Abslt_"],
+  "contact": { "sources": "https://github.com/Absltz/itemchat" },
+  "license": "GPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.itemchat.ItemChat"],
+    "client": ["com.example.itemchat.client.ItemChatClient"],
+    "jei_mod_plugin": ["com.example.itemchat.client.ItemChatJeiPlugin"]
+  },
+  "mixins": ["itemchat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": { "jei": "*", "ftbquests": "*" }
+}

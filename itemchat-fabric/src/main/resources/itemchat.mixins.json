@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.itemchat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ContainerAccessor", "MouseHandlerMixin", "KeyboardHandlerMixin", "KeyMappingMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
