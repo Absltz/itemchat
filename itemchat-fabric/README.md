@@ -1,25 +1,46 @@
 # ItemChat · Fabric 1.20.1
 
-在聊天里分享物品和任务。作者为 Abslt_。
+**English** · [简体中文](README.zh-CN.md)
 
-[下载 ItemChat 1.0.0](https://github.com/Absltz/itemchat/releases/tag/fabric-1.0.0-mc1.20.1)
+Share items and quests in Minecraft chat. Created by Abslt_.
 
-## 安装
+[Download ItemChat 1.0.0](https://github.com/Absltz/itemchat/releases/tag/fabric-1.0.0-mc1.20.1) · [Project overview](../README.md)
 
-使用 Java 17、Minecraft 1.20.1、Fabric Loader 和 Fabric API。把 `itemchat-1.0.0-fabric-1.20.1.jar` 放入游戏实例的 `mods` 目录。多人游戏需要在服务端和客户端安装。
+## Requirements
 
-JEI 和 FTB Quests 均为可选模组。使用任务分享时，客户端和服务端都需要 FTB Quests 及其依赖。
+Use Minecraft 1.20.1 with Java 17, Fabric Loader, and **Fabric API**.
 
-## 使用
+## Installation
 
-- 将鼠标悬停在背包、容器或 JEI 列表、书签、配方页的物品上，按中键分享。悬停聊天中的物品名可查看详情，点击物品名或 `[检查]` 可在 JEI 中查看配方。
-- 在任务树上将鼠标移到任务图标上，按中键分享。点击聊天中的任务名或 `[检查任务]` 可打开对应任务。
-- 在「选项 → 控制 → 按键绑定 → ItemChat → 展示物品或任务」中改绑键盘键或鼠标键，按 Esc 解绑。
+Place `itemchat-1.0.0-fabric-1.20.1.jar` in your client's `mods` folder. For multiplayer, install it on the server as well. When updating, replace the old ItemChat JAR so each instance has only one copy.
 
-## 构建和测试
+JEI and FTB Quests are optional. To share quests in multiplayer, install FTB Quests and its dependencies on both the client and the server.
 
-使用 JDK 17，在当前目录执行 `.\gradlew.bat clean build`。macOS 或 Linux 使用 `./gradlew clean build`。成品位于 `build/libs/`。
+## Sharing in chat
 
-运行 `.\gradlew.bat test -PwithIntegrations` 可以加载 JEI、FTB Quests 及其依赖进行测试。构建使用的版本见 [gradle.properties](gradle.properties)。
+- Middle-click an item in your inventory, a chest, or another container. Hover over its name in chat to see the tooltip.
+- With JEI, you can also share items from the ingredient list, recipe screens, and bookmarks. Click the item name or `[Check]` in chat to see its recipes.
+- With FTB Quests, middle-click a quest icon in the quest book. Click the quest name or `[Check Quest]` in chat to open it.
 
-[项目首页](../README.md) · [GPL-3.0](LICENSE)
+## Key bindings
+
+Go to **Options → Controls → Key Binds → ItemChat → Share item or quest**. Choose a keyboard key or mouse button, or press Esc to unbind it. Minecraft saves the setting automatically.
+
+ItemChat includes English and Simplified Chinese translations.
+
+## Building from source
+
+Set `JAVA_HOME` to JDK 17 and run the build from this directory.
+
+| Platform | Build command |
+| --- | --- |
+| Windows PowerShell | `.\gradlew.bat clean build` |
+| macOS / Linux | `sh gradlew clean build` |
+
+The build produces `build/libs/itemchat-1.0.0-fabric-1.20.1.jar`.
+
+Run `.\gradlew.bat test -PwithIntegrations` on Windows or `sh gradlew test -PwithIntegrations` on macOS or Linux to test with JEI, FTB Quests, and their dependencies. See [gradle.properties](gradle.properties) for the versions used.
+
+## License
+
+[GPL-3.0](LICENSE)

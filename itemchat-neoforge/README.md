@@ -1,57 +1,50 @@
-# ItemChat NeoForge 1.21.1
+# ItemChat · NeoForge 1.21.1
 
-将物品和任务分享到聊天栏，附带悬停预览与可点击的检查按钮。
+**English** · [简体中文](README.zh-CN.md)
 
-当前版本：1.2.3。作者：Abslt_。
+Share items and quests in Minecraft chat. Created by Abslt_.
 
-[下载成品](https://github.com/Absltz/itemchat/releases/tag/neoforge-1.2.3) · [项目总览](../README.md) · [Forge 1.20.1 版](../itemchat-forge/README.md)
+[Download ItemChat 1.2.3](https://github.com/Absltz/itemchat/releases/tag/neoforge-1.2.3) · [Project overview](../README.md) · [Forge 1.20.1](../itemchat-forge/README.md)
 
-## 环境要求
+## Requirements
 
-| 项目 | 版本 |
+| Component | Version |
 | --- | --- |
 | Minecraft | 1.21.1 |
-| NeoForge | 21.1.259（编译版本） |
+| NeoForge | 21.1.259 (build version) |
 | Java | 21 |
-| JEI | 19.x（可选） |
-| FTB Quests | 2101.x（可选） |
+| JEI | 19.x (optional) |
+| FTB Quests | 2101.x (optional) |
 
-## 功能
+## Installation
 
-- 分享背包、箱子及其它容器中的物品。
-- 分享 JEI 物品列表、配方界面和书签中的物品。
-- 分享 FTB 任务，点击 `[检查任务]` 打开对应任务。
-- 悬停消息中的物品名称查看提示，点击 `[检查]` 查看配方。
-- 内置简体中文和英文，支持自定义分享按键。
+Place the NeoForge 1.21.1 JAR in your client's `mods` folder. For multiplayer, install it on the server as well. When updating, replace the old ItemChat JAR so each instance has only one copy.
 
-## 安装
+JEI and FTB Quests are optional. To share quests in multiplayer, install FTB Quests and its dependencies on both the client and the server.
 
-将下载的 NeoForge 1.21.1 版 jar 放入客户端和服务端的 `mods` 目录。单人游戏只需放入客户端。更新时替换旧 jar，保留一个 ItemChat 版本即可。
+## Sharing in chat
 
-JEI 和 FTB Quests 为可选依赖。需要任务功能时，请在客户端和服务端安装 FTB Quests 及其依赖。
+- Middle-click an item in your inventory, a chest, or another container. Hover over its name in chat to see the tooltip.
+- With JEI, you can also share items from the ingredient list, recipe screens, and bookmarks. Click the item name or `[Check]` in chat to see its recipes.
+- With FTB Quests, middle-click a quest icon in the quest book. Click the quest name or `[Check Quest]` in chat to open it.
 
-## 使用与按键
+## Key bindings
 
-打开背包、容器或任务界面，鼠标悬停在目标上，按下分享键。默认使用鼠标中键。
+Go to **Options → Controls → Key Binds → ItemChat → Share item or quest**. Choose a keyboard key or mouse button, or press Esc to unbind it. You can also hold Shift, Ctrl, or Alt to bind a key combination. Minecraft saves the setting automatically.
 
-在「选项 → 控制 → 按键绑定 → ItemChat → 展示物品或任务」中改键。支持鼠标键、键盘键及 Shift、Ctrl、Alt 组合键；按 Esc 可解绑。设置会自动保存。
+ItemChat includes English and Simplified Chinese translations.
 
-## 构建
+## Building from source
 
-使用 JDK 21，设置 `JAVA_HOME` 后在本目录执行：
+Set `JAVA_HOME` to JDK 21 and run the build from this directory.
 
-```powershell
-# Windows PowerShell
-.\gradlew.bat build
-```
+| Platform | Build command |
+| --- | --- |
+| Windows PowerShell | `.\gradlew.bat build` |
+| macOS / Linux | `sh gradlew build` |
 
-```bash
-# macOS / Linux
-./gradlew build
-```
+The build produces `build/libs/itemchat-1.2.3-neoforge-1.21.1.jar`.
 
-构建产物位于 `build/libs/itemchat-1.2.3-neoforge-1.21.1.jar`。
+## License
 
-## 许可证
-
-GPL-3.0，完整条款见 [LICENSE](LICENSE)。
+[GPL-3.0](LICENSE)

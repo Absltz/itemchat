@@ -1,32 +1,51 @@
 # ItemChat · Forge 1.12.2
 
-在聊天中分享物品和任务。作者为 Abslt_。
+**English** · [简体中文](README.zh-CN.md)
 
-[下载 ItemChat 1.0.0](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.12.2)
+Share items and quests in Minecraft chat. Created by Abslt_.
 
-## 安装
+[Download ItemChat 1.0.0](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.12.2) · [Project overview](../README.md)
 
-使用 Minecraft 1.12.2、Forge 14.23.5.2860 和 Java 8。将 `itemchat-1.0.0-forge-1.12.2.jar` 放入客户端和服务端的 `mods` 目录。单人游戏只需安装在客户端。
+## Requirements
 
-| 可选模组 | 适配版本 | 用途 |
+Use Minecraft 1.12.2 with Forge 14.23.5.2860 and Java 8.
+
+| Optional mod | Tested version | Features |
 | --- | --- | --- |
-| JEI | 4.16.1.1013 | 分享列表、配方页或书签中的物品，点击聊天消息查看配方 |
-| FTB Quests | 1202.9.0.15 | 分享任务，点击聊天消息定位任务 |
+| JEI | 4.16.1.1013 | Share items from JEI and open recipes from chat |
+| FTB Quests | 1202.9.0.15 | Share quests and open them from chat |
 
-使用任务功能时，客户端和服务端还需安装 FTB Quests 及其依赖。本工程使用 FTBLib 5.4.7.2 和 Item Filters 1.0.4.2 进行加载检查。
+The loading tests also used FTBLib 5.4.7.2 and Item Filters 1.0.4.2.
 
-## 使用
+## Installation
 
-将鼠标移到背包、箱子或 JEI 中的物品上，按鼠标中键分享。悬停聊天中的物品名可查看详情，点击物品名或 `[检查]` 查看配方。
+Place `itemchat-1.0.0-forge-1.12.2.jar` in your client's `mods` folder. For multiplayer, install it on the server as well. When updating, replace the old ItemChat JAR so each instance has only one copy.
 
-在任务树上将鼠标移到任务图标上，按分享键发送任务。点击任务名或 `[检查任务]` 即可打开对应任务。
+JEI and FTB Quests are optional. To share quests in multiplayer, install FTB Quests and its dependencies on both the client and the server.
 
-在「选项 → 控制 → ItemChat → 展示物品或任务」中修改按键，按 Esc 解绑。
+## Sharing in chat
 
-## 构建
+- Middle-click an item in your inventory, a chest, or another container. Hover over its name in chat to see the tooltip.
+- With JEI, you can also share items from the ingredient list, recipe screens, and bookmarks. Click the item name or `[Check]` in chat to see its recipes.
+- With FTB Quests, middle-click a quest icon in the quest book. Click the quest name or `[Check Quest]` in chat to open it.
 
-使用 JDK 17 启动 Gradle，并安装 JDK 8 用于编译和测试。若 Gradle 未自动识别 JDK 8，将环境变量 `JAVA8_HOME` 指向其安装目录。
+## Key bindings
 
-在当前目录执行 `.\gradlew.bat clean build`，macOS 或 Linux 使用 `./gradlew clean build`。成品位于 `build/libs/`。
+Go to **Options → Controls → ItemChat → Share item or quest**. Choose a keyboard key or mouse button, or press Esc to unbind it. You can also hold Shift, Ctrl, or Alt to bind a key combination. Minecraft saves the setting automatically.
 
-[返回项目首页](../README.md) · [GPL-3.0](LICENSE)
+ItemChat includes English and Simplified Chinese translations.
+
+## Building from source
+
+Set `JAVA_HOME` to JDK 17 to run Gradle. Install JDK 8 for compilation and tests. If Gradle cannot find it, set `JAVA8_HOME` to the JDK 8 directory.
+
+| Platform | Build command |
+| --- | --- |
+| Windows PowerShell | `.\gradlew.bat clean build` |
+| macOS / Linux | `sh gradlew clean build` |
+
+The build produces `build/libs/itemchat-1.0.0-forge-1.12.2.jar`.
+
+## License
+
+[GPL-3.0](LICENSE)
