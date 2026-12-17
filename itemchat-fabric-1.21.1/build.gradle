@@ -1,0 +1,55 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+
+group = 'com.example.itemchat'
+version = mod_version
+base.archivesName = "itemchat"
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.blamejared.com'; content { includeGroup "mezz.jei" } }
+    maven { url = 'https://maven.ftb.dev/releases'; content { includeGroup "dev.ftb.mods" } }
+    maven { url = 'https://maven.architectury.dev'; content { includeGroup "dev.architectury" } }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    [
+        "mezz.jei:jei-${minecraft_version}-fabric:${jei_version}",
+        "dev.ftb.mods:ftb-quests-fabric:${ftb_quests_version}",
+        "dev.ftb.mods:ftb-library-fabric:${ftb_library_version}",
+        "dev.ftb.mods:ftb-teams-fabric:${ftb_teams_version}",
+        "dev.architectury:architectury-fabric:${architectury_version}"
+    ].each { dependency ->
+        modCompileOnly(dependency) { transitive = false }
+        if (project.hasProperty('withIntegrations')) {
+            modLocalRuntime(dependency) { transitive = false }
+        }
+    }
+    testImplementation "net.fabricmc:fabric-loader-junit:${loader_version}"
+}
+
+test {
+    useJUnitPlatform()
+    systemProperty 'fabric.side', 'client'
+    systemProperty 'itemchat.integrations', project.hasProperty('withIntegrations')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching("fabric.mod.json") { expand version: project.version }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+remapJar {
+    archiveClassifier = "fabric-${minecraft_version}"
+}

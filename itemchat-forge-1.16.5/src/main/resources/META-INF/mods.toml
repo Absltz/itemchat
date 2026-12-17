@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,37)"
+license="GPL-3.0"
+
+[[mods]]
+modId="itemchat"
+version="${version}"
+displayName="ItemChat"
+authors="Abslt_"
+displayURL="https://github.com/Absltz/itemchat"
+description="Share hovered items and quests in chat. Change the middle mouse shortcut in Controls."
+
+[[dependencies.itemchat]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.0,37)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.itemchat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5]"
+ordering="NONE"
+side="BOTH"
