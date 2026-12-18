@@ -42,7 +42,7 @@ ItemChat includes English and Simplified Chinese translations.
 
 ## Building from source
 
-Each version builds independently. Open the project directory for [Forge 1.12.2](itemchat-forge-1.12.2/README.md), [Forge 1.16.5](itemchat-forge-1.16.5/README.md), [Forge 1.19.2](itemchat-forge-1.19.2/README.md), [Fabric 1.20.1](itemchat-fabric/README.md), [Forge 1.20.1](itemchat-forge/README.md), [Fabric 1.21.1](itemchat-fabric-1.21.1/README.md), or [NeoForge 1.21.1](itemchat-neoforge/README.md).
+Each version builds independently. Open the project directory for [Forge 1.12.2](itemchat-forge-1.12.2/README.md), [Forge 1.16.5](itemchat-forge-1.16.5/README.md), [Forge 1.19.2](itemchat-forge-1.19.2/README.md), [Fabric 1.20.1](itemchat-fabric-1.20.1/README.md), [Forge 1.20.1](itemchat-forge/README.md), [Fabric 1.21.1](itemchat-fabric-1.21.1/README.md), or [NeoForge 1.21.1](itemchat-neoforge/README.md).
 
 Set `JAVA_HOME` to the JDK listed in the downloads table. For **Forge 1.12.2 and 1.16.5**, use JDK 17 to run Gradle and set `JAVA8_HOME` to JDK 8 for compilation and tests.
 
@@ -55,4 +55,4 @@ The built JAR is in `build/libs/`.
 
 ## License
 
-All versions use [GPL-3.0](itemchat-fabric/LICENSE). Each project directory includes a copy of the license.
+All versions use [GPL-3.0](itemchat-fabric-1.20.1/LICENSE). Each project directory includes a copy of the license.

@@ -44,7 +44,7 @@ ItemChat 内置简体中文和英文。
 
 各工程可独立构建。根据游戏版本和加载器，进入以下工程目录之一。
 
- [Forge 1.12.2](itemchat-forge-1.12.2/README.zh-CN.md)、[Forge 1.16.5](itemchat-forge-1.16.5/README.zh-CN.md)、[Forge 1.19.2](itemchat-forge-1.19.2/README.zh-CN.md)、[Fabric 1.20.1](itemchat-fabric/README.zh-CN.md)、[Forge 1.20.1](itemchat-forge/README.zh-CN.md)、[Fabric 1.21.1](itemchat-fabric-1.21.1/README.zh-CN.md) 或 [NeoForge 1.21.1](itemchat-neoforge/README.zh-CN.md)。
+ [Forge 1.12.2](itemchat-forge-1.12.2/README.zh-CN.md)、[Forge 1.16.5](itemchat-forge-1.16.5/README.zh-CN.md)、[Forge 1.19.2](itemchat-forge-1.19.2/README.zh-CN.md)、[Fabric 1.20.1](itemchat-fabric-1.20.1/README.zh-CN.md)、[Forge 1.20.1](itemchat-forge/README.zh-CN.md)、[Fabric 1.21.1](itemchat-fabric-1.21.1/README.zh-CN.md) 或 [NeoForge 1.21.1](itemchat-neoforge/README.zh-CN.md)。
 
 将 `JAVA_HOME` 指向下载表中对应版本的 JDK。**Forge 1.12.2 和 1.16.5** 版需将 `JAVA_HOME` 指向 JDK 17 来运行 Gradle，并将 `JAVA8_HOME` 指向 JDK 8 来编译和测试。
 
@@ -57,4 +57,4 @@ ItemChat 内置简体中文和英文。
 
 ## 许可证
 
-各版本均采用 [GPL-3.0](itemchat-fabric/LICENSE) 许可证，各工程目录下均有完整条款。
+各版本均采用 [GPL-3.0](itemchat-fabric-1.20.1/LICENSE) 许可证，各工程目录下均有完整条款。

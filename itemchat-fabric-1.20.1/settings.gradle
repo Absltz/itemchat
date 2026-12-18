@@ -5,4 +5,4 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = 'itemchat-fabric'
+rootProject.name = 'itemchat-fabric-1.20.1'
