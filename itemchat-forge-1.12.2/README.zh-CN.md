@@ -1,6 +1,6 @@
 # ItemChat · Forge 1.12.2
 
-[English](README.md) · **简体中文**
+[English](./README.md) · **简体中文**
 
 在聊天中分享物品和任务。作者为 Abslt_。
 

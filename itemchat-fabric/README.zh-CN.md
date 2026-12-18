@@ -1,6 +1,6 @@
 # ItemChat · Fabric 1.20.1
 
-[English](README.md) · **简体中文**
+[English](./README.md) · **简体中文**
 
 在聊天里分享物品和任务。作者为 Abslt_。
 

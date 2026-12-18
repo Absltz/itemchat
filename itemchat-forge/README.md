@@ -1,6 +1,6 @@
 # ItemChat · Forge 1.20.1
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](./README.zh-CN.md)
 
 Share items and quests in Minecraft chat. Created by Abslt_.
 

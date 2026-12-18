@@ -1,6 +1,6 @@
 # ItemChat · NeoForge 1.21.1
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](./README.zh-CN.md)
 
 Share items and quests in Minecraft chat. Created by Abslt_.
 

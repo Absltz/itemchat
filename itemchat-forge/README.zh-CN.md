@@ -1,6 +1,6 @@
 # ItemChat · Forge 1.20.1
 
-[English](README.md) · **简体中文**
+[English](./README.md) · **简体中文**
 
 将物品和任务分享到聊天栏，附带悬停预览与可点击的检查按钮。
 
