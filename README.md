@@ -12,6 +12,7 @@ By Abslt_
 | --- | --- | --- | --- | --- |
 | Forge | 1.12.2 | 8 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.12.2) |
 | Forge | 1.16.5 | 8 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.16.5) |
+| Forge | 1.19.2 | 17 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.19.2) |
 | Fabric | 1.20.1 | 17 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/fabric-1.0.0-mc1.20.1) |
 | Forge | 1.20.1 | 17 | 1.3.1 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.3.1) |
 | Fabric | 1.21.1 | 21 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/fabric-1.0.0-mc1.21.1) |
@@ -41,7 +42,7 @@ ItemChat includes English and Simplified Chinese translations.
 
 ## Building from source
 
-Each version builds independently. Open the project directory for [Forge 1.12.2](itemchat-forge-1.12.2/README.md), [Forge 1.16.5](itemchat-forge-1.16.5/README.md), [Fabric 1.20.1](itemchat-fabric/README.md), [Forge 1.20.1](itemchat-forge/README.md), [Fabric 1.21.1](itemchat-fabric-1.21.1/README.md), or [NeoForge 1.21.1](itemchat-neoforge/README.md).
+Each version builds independently. Open the project directory for [Forge 1.12.2](itemchat-forge-1.12.2/README.md), [Forge 1.16.5](itemchat-forge-1.16.5/README.md), [Forge 1.19.2](itemchat-forge-1.19.2/README.md), [Fabric 1.20.1](itemchat-fabric/README.md), [Forge 1.20.1](itemchat-forge/README.md), [Fabric 1.21.1](itemchat-fabric-1.21.1/README.md), or [NeoForge 1.21.1](itemchat-neoforge/README.md).
 
 Set `JAVA_HOME` to the JDK listed in the downloads table. For **Forge 1.12.2 and 1.16.5**, use JDK 17 to run Gradle and set `JAVA8_HOME` to JDK 8 for compilation and tests.
 

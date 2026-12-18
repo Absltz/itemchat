@@ -1,0 +1,60 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'com.example.itemchat'
+version = mod_version
+base.archivesName = 'itemchat'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.19.2'
+    runs {
+        data {
+            workingDirectory project.file('run')
+            args '--mod', 'itemchat', '--all', '--output', file('build/generated/data')
+            mods {
+                itemchat { source sourceSets.main }
+            }
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.19.2-43.2.14'
+    [
+        'curse.maven:jei-238222:4712866',
+        'curse.maven:ftb-quests-289412:4911648',
+        'curse.maven:ftb-library-404465:4661834',
+        'curse.maven:ftb-teams-404468:4611938',
+        'curse.maven:architectury-419699:4555749',
+        'curse.maven:item-filters-309674:4553326'
+    ].each { coordinate ->
+        compileOnly fg.deobf(coordinate)
+        if (project.hasProperty('withIntegrations')) testRuntimeOnly fg.deobf(coordinate)
+    }
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}
+
+jar {
+    archiveClassifier = 'forge-1.19.2'
+    finalizedBy 'reobfJar'
+}
+
+test {
+    systemProperty 'itemchat.integrations', project.hasProperty('withIntegrations')
+}
