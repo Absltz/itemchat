@@ -8,7 +8,7 @@
 
 ## 下载
 
-| 加载器 | Minecraft | Java | ItemChat | 下载 |
+| 加载器 | Minecraft | Java | 版本 | 下载 |
 | --- | --- | --- | --- | --- |
 | Forge | 1.12.2 | 8 | 1.0.0 | [下载](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.12.2) |
 | Forge | 1.16.5 | 8 | 1.0.0 | [下载](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.16.5) |

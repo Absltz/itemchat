@@ -8,7 +8,7 @@ By Abslt_
 
 ## Downloads
 
-| Loader | Minecraft | Java | ItemChat | Download |
+| Loader | Minecraft | Java | Version | Download |
 | --- | --- | --- | --- | --- |
 | Forge | 1.12.2 | 8 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.12.2) |
 | Forge | 1.16.5 | 8 | 1.0.0 | [Download](https://github.com/Absltz/itemchat/releases/tag/forge-1.0.0-mc1.16.5) |
